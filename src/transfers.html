@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transferencias - DashPro</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+    <div class="dashboard">
+        <!-- El menú lateral se podría incluir aquí si se convierte en un componente reutilizable -->
+        <main class="main-content" style="padding-left: 280px; width: 100vw;">
+            <header class="top-bar">
+                <h1 class="page-title">Gestión de Transferencias</h1>
+                <div class="top-bar-actions">
+                    <button class="primary-btn">
+                        <i class="fas fa-plus"></i>
+                        Nueva Transferencia
+                    </button>
+                </div>
+            </header>
+            <div class="content">
+                <div class="card">
+                    <div class="card-header">
+                        <h3 class="card-title">Historial de Transferencias</h3>
+                    </div>
+                    <div class="table-container">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Fecha</th>
+                                    <th>Origen</th>
+                                    <th>Destino</th>
+                                    <th>Estado</th>
+                                    <th>Acciones</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <!-- Ejemplo de fila de transferencia -->
+                                <tr>
+                                    <td>T001</td>
+                                    <td>2024-05-23</td>
+                                    <td>Almacén Principal</td>
+                                    <td>Almacén Norte</td>
+                                    <td><span class="badge success">Completado</span></td>
+                                    <td class="action-buttons">
+                                        <button class="icon-btn-sm"><i class="fas fa-eye"></i></button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>T002</td>
+                                    <td>2024-05-24</td>
+                                    <td>Almacén Norte</td>
+                                    <td>Almacén Principal</td>
+                                    <td><span class="badge warning">En Tránsito</span></td>
+                                    <td class="action-buttons">
+                                        <button class="icon-btn-sm"><i class="fas fa-eye"></i></button>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Añadir Usuario - DashPro</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+    <div class="dashboard">
+        <main class="main-content" style="padding-left: 280px; width: 100vw;">
+            <header class="top-bar">
+                <h1 class="page-title">Añadir Nuevo Usuario</h1>
+            </header>
+            <div class="content">
+                <div class="card">
+                    <div class="card-header">
+                        <h3 class="card-title">Información del Usuario</h3>
+                    </div>
+                    <div class="card-body">
+                        <form action="/add_user" method="post">
+                            <div class="form-group">
+                                <label for="fullname">Nombre Completo</label>
+                                <input type="text" id="fullname" name="fullname" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="password">Contraseña Temporal</label>
+                                <input type="password" id="password" name="password" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="role">Rol</label>
+                                <select id="role" name="role">
+                                    <option value="admin">Administrador</option>
+                                    <option value="warehouse">Almacén</option>
+                                    <option value="audit">Auditoría</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="location">Sede/Almacén</label>
+                                <select id="location" name="location">
+                                    <option value="principal">Principal</option>
+                                    <option value="norte">Norte</option>
+                                    <option value="sur">Sur</option>
+                                    <option value="">N/A (Para roles no asociados a almacén)</option>
+                                </select>
+                            </div>
+                            <div class="form-actions">
+                                <button type="submit" class="primary-btn">Guardar Usuario</button>
+                                <a href="/users" class="secondary-btn">Cancelar</a>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

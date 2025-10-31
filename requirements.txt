@@ -1,6 +1,4 @@
-# Dev environment
-pip
-autopep8
-
-# App
-flask
+Flask==3.1.2
+Flask-Session==0.8.0
+Flask-SQLAlchemy==3.1.1
+Flask-Migrate==4.0.7
